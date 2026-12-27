@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\TestProject\\TPProject\\BE_DotNet8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpproject\\be_dotnet8\\controllers\\knowledgebasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:controllers\\knowledgebasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpproject\\be_dotnet8\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpproject\\be_dotnet8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpproject\\be_dotnet8\\options\\aioptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:options\\aioptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpproject\\be_dotnet8\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpproject\\be_dotnet8\\services\\questionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:services\\questionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpproject\\be_dotnet8\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpproject\\be_dotnet8\\controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\TestProject\\TPProject\\BE_DotNet8\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\TestProject\\TPProject\\BE_DotNet8\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAYwEcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T10:32:26.23Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KnowledgeBaseController.cs",
+              "DocumentMoniker": "E:\\TestProject\\TPProject\\BE_DotNet8\\Controllers\\KnowledgeBaseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\KnowledgeBaseController.cs",
+              "ToolTip": "E:\\TestProject\\TPProject\\BE_DotNet8\\Controllers\\KnowledgeBaseController.cs",
+              "RelativeToolTip": "Controllers\\KnowledgeBaseController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEkAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T10:15:49.973Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QuestionService.cs",
+              "DocumentMoniker": "E:\\TestProject\\TPProject\\BE_DotNet8\\Services\\QuestionService.cs",
+              "RelativeDocumentMoniker": "Services\\QuestionService.cs",
+              "ToolTip": "E:\\TestProject\\TPProject\\BE_DotNet8\\Services\\QuestionService.cs",
+              "RelativeToolTip": "Services\\QuestionService.cs",
+              "ViewState": "AQIAAKkAAAAAAAAAAAAAANQAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T15:42:49.655Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\TestProject\\TPProject\\BE_DotNet8\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "E:\\TestProject\\TPProject\\BE_DotNet8\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAACgAAABYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T17:11:52.944Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "QuestionsController.cs",
+              "DocumentMoniker": "E:\\TestProject\\TPProject\\BE_DotNet8\\Controllers\\QuestionsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\QuestionsController.cs",
+              "ToolTip": "E:\\TestProject\\TPProject\\BE_DotNet8\\Controllers\\QuestionsController.cs",
+              "RelativeToolTip": "Controllers\\QuestionsController.cs",
+              "ViewState": "AQIAAEQAAAAAAAAAAAAAAIoAAABPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T16:14:01.141Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\TestProject\\TPProject\\BE_DotNet8\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "E:\\TestProject\\TPProject\\BE_DotNet8\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACMAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-27T18:59:17.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AiOptions.cs",
+              "DocumentMoniker": "E:\\TestProject\\TPProject\\BE_DotNet8\\Options\\AiOptions.cs",
+              "RelativeDocumentMoniker": "Options\\AiOptions.cs",
+              "ToolTip": "E:\\TestProject\\TPProject\\BE_DotNet8\\Options\\AiOptions.cs",
+              "RelativeToolTip": "Options\\AiOptions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T18:37:24.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\TestProject\\TPProject\\BE_DotNet8\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "E:\\TestProject\\TPProject\\BE_DotNet8\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-27T18:37:17.041Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

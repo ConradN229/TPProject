@@ -1,0 +1,6 @@
+@BE_DotNet8_HostAddress = http://localhost:5026
+
+GET {{BE_DotNet8_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
