@@ -73,5 +73,16 @@ namespace BE_DotNet8.Controllers
             var deleted = await _kbService.DeleteAsync(id, ct);
             return deleted ? NoContent() : NotFound();
         }
+
+        /// <summary>
+        /// Sinh lại embedding cho toàn bộ bài KB active (hữu ích sau khi seed hoặc đổi model).
+        /// </summary>
+        [HttpPost("reindex")]
+        [Authorize(Roles = "Admin")]
+        public async Task<ActionResult<ReindexResultDto>> Reindex(CancellationToken ct)
+        {
+            var result = await _kbService.ReindexEmbeddingsAsync(ct);
+            return Ok(result);
+        }
     }
 }

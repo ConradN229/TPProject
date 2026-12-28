@@ -55,3 +55,27 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# Secrets & Environment
+.env
+*.user
+*.suo
+appsettings.Development.json
+appsettings.Local.json
+
+# .NET
+**/bin/
+**/obj/
+**/.vs/
+
+# Angular / Node
+**/node_modules/
+**/dist/
+**/.angular/
+npm-debug.log*
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

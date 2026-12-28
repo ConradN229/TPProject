@@ -1,12 +1,9 @@
 ﻿using BE_DotNet8.AI.Interfaces;
 using BE_DotNet8.AI.Models;
-using BE_DotNet8.AI.SmartFaq.Api.Ai;
 using BE_DotNet8.Data;
 using BE_DotNet8.Options;
 using Microsoft.Extensions.Options;
-using System.Text.Json.Serialization;
 using System.Text.Json;
-using System.Text;
 using Microsoft.EntityFrameworkCore;
 
 namespace BE_DotNet8.AI

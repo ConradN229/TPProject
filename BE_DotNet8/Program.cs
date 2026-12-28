@@ -40,7 +40,7 @@ var jwtOptions = builder.Configuration
 builder.Services.AddScoped<IPasswordHasher<User>, PasswordHasher<User>>();
 builder.Services.AddScoped<IAuthService, AuthService>();
 builder.Services.AddScoped<IKnowledgeBaseService, KnowledgeBaseService>();
-builder.Services.AddScoped<IEmbeddingService, GeminiEmbeddingService>();
+builder.Services.AddHttpClient<IEmbeddingService, GeminiEmbeddingService>();
 builder.Services.AddScoped<IQuestionService, QuestionService>();
 builder.Services.AddScoped<IKnowledgeRetriever, KeywordKnowledgeRetriever>();
 builder.Services.AddScoped<IAiSuggestionService, MockAiSuggestionService>();
@@ -49,6 +49,13 @@ builder.Services.Configure<AiOptions>(builder.Configuration.GetSection(AiOptions
 var aiApiKey = builder.Configuration[$"{AiOptions.SectionName}:ApiKey"];
 
 builder.Services.AddScoped<KeywordKnowledgeRetriever>();
+
+if (!string.IsNullOrWhiteSpace(aiApiKey))
+{
+    builder.Services.AddHttpClient<IEmbeddingService, GeminiEmbeddingService>();
+    builder.Services.AddHttpClient<IAiSuggestionService, GeminiSuggestionService>();
+    builder.Services.AddScoped<IKnowledgeRetriever, SemanticKnowledgeRetriever>();
+}
 
 builder.Services
     .AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
