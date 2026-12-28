@@ -1,0 +1,177 @@
+<div class="page-header">
+  <div>
+    <h2>
+      {{ auth.isAdmin() ? 'Admin Review Queue' : 'My Questions' }}
+    </h2>
+
+    <p class="muted">
+      {{
+        auth.isAdmin()
+          ? 'Review AI-suggested answers before approving, editing, or rejecting.'
+          : 'Ask a question and our AI will draft an answer from the knowledge base.'
+      }}
+    </p>
+  </div>
+
+  <button
+    type="button"
+    class="btn btn-primary"
+    (click)="showForm = !showForm"
+  >
+    {{ showForm ? 'Cancel' : '+ Ask Question' }}
+  </button>
+</div>
+
+@if (showForm) {
+  <div class="card mb">
+    <h3>Submit a Question</h3>
+
+    @if (submitError) {
+      <div class="alert alert-error">
+        {{ submitError }}
+      </div>
+    }
+
+    <form (ngSubmit)="submitQuestion()">
+      <label>Title</label>
+
+      <input
+        type="text"
+        [(ngModel)]="newTitle"
+        name="title"
+        required
+        minlength="5"
+        placeholder="e.g., How do I connect to the corporate VPN?"
+      />
+
+      <label>Details</label>
+
+      <textarea
+        [(ngModel)]="newBody"
+        name="body"
+        rows="3"
+        required
+        minlength="10"
+        placeholder="Provide enough context so AI can find the right article..."
+      ></textarea>
+
+      <button
+        type="submit"
+        class="btn btn-primary"
+        [disabled]="submitting"
+      >
+        {{
+          submitting
+            ? 'Submitting & generating AI suggestion...'
+            : 'Submit Question'
+        }}
+      </button>
+    </form>
+  </div>
+}
+
+<div class="toolbar">
+  <input
+    type="text"
+    [(ngModel)]="search"
+    placeholder="Search questions..."
+    (keyup.enter)="load()"
+  />
+
+  <select [(ngModel)]="statusFilter" (change)="load()">
+    <option value="">All Statuses</option>
+    <option value="Suggested">Suggested</option>
+    <option value="NeedsManualReview">NeedsManualReview</option>
+    <option value="Approved">Approved</option>
+    <option value="Rejected">Rejected</option>
+  </select>
+
+  <button type="button" class="btn btn-outline" (click)="load()">
+    Refresh
+  </button>
+</div>
+
+@if (error) {
+  <div class="alert alert-error">
+    {{ error }}
+  </div>
+}
+
+@if (loading) {
+  <div class="card muted">Loading questions...</div>
+} @else if (questions.length === 0) {
+  <div class="card muted">No questions found.</div>
+} @else {
+  <div class="card table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Status</th>
+          <th>AI Confidence</th>
+
+          @if (auth.isAdmin()) {
+            <th>Asked By</th>
+          }
+
+          <th>Created</th>
+          <th></th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (q of questions; track q.id) {
+          <tr>
+            <td>
+              <a [routerLink]="['/questions', q.id]" class="row-link">
+                {{ q.title }}
+              </a>
+            </td>
+
+            <td>
+              <span
+                class="status-badge"
+                [class]="'status-' + q.status"
+              >
+                {{ q.status }}
+              </span>
+            </td>
+
+            <td>
+              @if (q.latestConfidence !== null) {
+                <span class="mono">
+                  {{ q.latestConfidence | percent: '1.0-0' }}
+                </span>
+              } @else {
+                <span class="muted">—</span>
+              }
+            </td>
+
+            @if (auth.isAdmin()) {
+              <td>{{ q.askedByName }}</td>
+            }
+
+            <td class="muted small">
+              {{ q.createdAt | date: 'short' }}
+            </td>
+
+            <td class="text-right">
+              <a
+                [routerLink]="['/questions', q.id]"
+                class="btn btn-sm btn-outline"
+              >
+                {{
+                  auth.isAdmin() &&
+                  (q.status === 'Suggested' ||
+                    q.status === 'NeedsManualReview')
+                    ? 'Review'
+                    : 'View'
+                }}
+              </a>
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+}

@@ -1,0 +1,41 @@
+@if (auth.isLoggedIn()) {
+  <header class="navbar">
+    <div class="nav-inner">
+      <a routerLink="/questions" class="brand">
+        Smart FAQ Manager
+      </a>
+
+      <nav class="nav-links">
+        <a routerLink="/questions" routerLinkActive="active">
+          {{ auth.isAdmin() ? 'Review Queue' : 'My Questions' }}
+        </a>
+
+        <a routerLink="/kb" routerLinkActive="active">
+          Knowledge Base
+        </a>
+      </nav>
+
+      <div class="nav-user">
+        <span class="user-name">
+          {{ auth.currentUser()?.fullName }}
+        </span>
+
+        <span class="role-badge" [class.admin]="auth.isAdmin()">
+          {{ auth.currentUser()?.role }}
+        </span>
+
+        <button
+          class="btn btn-sm btn-outline"
+          type="button"
+          (click)="logout()"
+        >
+          Logout
+        </button>
+      </div>
+    </div>
+  </header>
+}
+
+<main class="container">
+  <router-outlet />
+</main>

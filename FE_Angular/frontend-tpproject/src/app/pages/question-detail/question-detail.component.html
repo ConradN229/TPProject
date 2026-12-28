@@ -1,0 +1,251 @@
+<div class="mb">
+  <a routerLink="/questions" class="back-link">
+    ← Back to Questions
+  </a>
+</div>
+
+@if (loading) {
+  <div class="card muted">Loading question...</div>
+} @else if (error) {
+  <div class="alert alert-error">{{ error }}</div>
+} @else if (q) {
+  <div class="card mb">
+    <div class="row-between">
+      <span class="status-badge" [class]="'status-' + q.status">
+        {{ q.status }}
+      </span>
+
+      <span class="muted small">
+        Asked by {{ q.askedByName }} · {{ q.createdAt | date: 'medium' }}
+      </span>
+    </div>
+
+    <h2 class="mt-sm">{{ q.title }}</h2>
+    <p class="pre-wrap">{{ q.body }}</p>
+  </div>
+
+  @if (actionError) {
+    <div class="alert alert-error">{{ actionError }}</div>
+  }
+
+  @if (actionSuccess) {
+    <div class="alert alert-success">{{ actionSuccess }}</div>
+  }
+
+  @if (q.finalAnswer) {
+    <div class="card card-approved mb">
+      <div class="row-between">
+        <h3>Final Approved Answer</h3>
+
+        @if (q.reviewedByName) {
+          <span class="muted small">
+            Approved by {{ q.reviewedByName }} ·
+            {{ q.reviewedAt | date: 'short' }}
+          </span>
+        }
+      </div>
+
+      <p class="pre-wrap">{{ q.finalAnswer }}</p>
+
+      @if (q.adminNote) {
+        <p class="muted small">
+          <strong>Note:</strong> {{ q.adminNote }}
+        </p>
+      }
+    </div>
+  }
+
+  @if (q.status === 'Rejected' && q.adminNote) {
+    <div class="card card-rejected mb">
+      <h3>Rejected</h3>
+      <p><strong>Reason:</strong> {{ q.adminNote }}</p>
+
+      @if (q.reviewedByName) {
+        <p class="muted small">
+          Reviewed by {{ q.reviewedByName }} ·
+          {{ q.reviewedAt | date: 'short' }}
+        </p>
+      }
+    </div>
+  }
+
+  <div class="card mb">
+    <div class="row-between">
+      <h3>AI Suggestion</h3>
+
+      @if (auth.isAdmin() && canReview()) {
+        <button
+          type="button"
+          class="btn btn-sm btn-outline"
+          (click)="regenerate()"
+          [disabled]="busy"
+        >
+          {{ busy ? 'Working...' : 'Regenerate AI' }}
+        </button>
+      }
+    </div>
+
+    @if (q.latestSuggestion; as s) {
+      <div class="meta-row">
+        <span>
+          Confidence:
+          <strong>{{ s.confidence | percent: '1.0-0' }}</strong>
+        </span>
+
+        <span>
+          Model:
+          <code class="mono">{{ s.modelUsed }}</code>
+        </span>
+
+        <span>
+          Decision:
+          <strong>{{ s.decision }}</strong>
+        </span>
+      </div>
+
+      <p class="pre-wrap suggestion-text">
+        {{ s.suggestedAnswer }}
+      </p>
+
+      @if (s.reasoning) {
+        <p class="muted small">
+          <strong>Reasoning:</strong> {{ s.reasoning }}
+        </p>
+      }
+
+      <div class="sources-box">
+        <strong>Cited KB Sources:</strong>
+
+        @if (s.sources.length === 0) {
+          <span class="muted small">
+            None (insufficient KB match)
+          </span>
+        } @else {
+          <ul class="source-list">
+            @for (src of s.sources; track src.id) {
+              <li>
+                #{{ src.id }} — {{ src.title }}
+
+                @if (!src.isActive) {
+                  <span class="muted small">(archived)</span>
+                }
+              </li>
+            }
+          </ul>
+        }
+      </div>
+    } @else {
+      <p class="muted">
+        No AI suggestion available (needs manual review).
+      </p>
+    }
+  </div>
+
+  @if (auth.isAdmin() && canReview()) {
+    <div class="card mb">
+      <h3>Admin Review Actions</h3>
+
+      <div class="btn-row mb">
+        @if (q.latestSuggestion) {
+          <button
+            type="button"
+            class="btn btn-success"
+            (click)="approve()"
+            [disabled]="busy"
+          >
+            Approve AI Answer
+          </button>
+        }
+
+        <button
+          type="button"
+          class="btn btn-primary"
+          (click)="openEdit()"
+          [disabled]="busy"
+        >
+          Edit & Approve
+        </button>
+
+        <button
+          type="button"
+          class="btn btn-danger"
+          (click)="openReject()"
+          [disabled]="busy"
+        >
+          Reject
+        </button>
+      </div>
+
+      @if (mode === 'edit') {
+        <div class="action-panel">
+          <label>Edited Final Answer</label>
+
+          <textarea
+            [(ngModel)]="editedAnswer"
+            rows="4"
+          ></textarea>
+
+          <label>Admin Note (optional)</label>
+
+          <input
+            type="text"
+            [(ngModel)]="adminNote"
+            placeholder="Short note about what changed..."
+          />
+
+          <div class="btn-row">
+            <button
+              type="button"
+              class="btn btn-primary"
+              (click)="editApprove()"
+              [disabled]="busy || !editedAnswer.trim()"
+            >
+              Save & Approve
+            </button>
+
+            <button
+              type="button"
+              class="btn btn-outline"
+              (click)="mode = 'none'"
+              [disabled]="busy"
+            >
+              Cancel
+            </button>
+          </div>
+        </div>
+      }
+
+      @if (mode === 'reject') {
+        <div class="action-panel">
+          <label>Rejection Reason</label>
+
+          <input
+            type="text"
+            [(ngModel)]="rejectReason"
+            placeholder="e.g., Out of scope / insufficient details..."
+          />
+
+          <div class="btn-row">
+            <button
+              type="button"
+              class="btn btn-danger"
+              (click)="reject()"
+              [disabled]="busy || rejectReason.trim().length < 3"
+            >
+              Confirm Reject
+            </button>
+
+            <button
+              type="button"
+              class="btn btn-outline"
+              (click)="mode = 'none'"
+              [disabled]="busy"
+            >
+              Cancel
+            </button>
+          </div>
+        </div>
+      }
+    </div>
+  }
+}

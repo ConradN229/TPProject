@@ -1,0 +1,166 @@
+<div class="page-header">
+  <div>
+    <h2>Knowledge Base</h2>
+
+    <p class="muted">
+      Reference articles used by the AI assistant to ground its answers.
+    </p>
+  </div>
+
+  @if (auth.isAdmin()) {
+    <div class="btn-row">
+      <button
+        type="button"
+        class="btn btn-outline"
+        (click)="reindex()"
+        [disabled]="reindexing"
+      >
+        {{ reindexing ? 'Reindexing...' : 'Reindex Embeddings' }}
+      </button>
+
+      <button
+        type="button"
+        class="btn btn-primary"
+        (click)="startCreate()"
+      >
+        + New Article
+      </button>
+    </div>
+  }
+</div>
+
+@if (message) {
+  <div class="alert alert-success">{{ message }}</div>
+}
+
+@if (error) {
+  <div class="alert alert-error">{{ error }}</div>
+}
+
+@if (showForm && auth.isAdmin()) {
+  <div class="card mb">
+    <h3>
+      {{ editingId ? 'Edit Article #' + editingId : 'Create Knowledge Article' }}
+    </h3>
+
+    <form (ngSubmit)="save()">
+      <label>Title</label>
+
+      <input
+        type="text"
+        [(ngModel)]="formTitle"
+        name="title"
+        required
+        minlength="3"
+      />
+
+      <label>Content</label>
+
+      <textarea
+        [(ngModel)]="formContent"
+        name="content"
+        rows="4"
+        required
+        minlength="10"
+      ></textarea>
+
+      <label>Tags (comma separated)</label>
+
+      <input
+        type="text"
+        [(ngModel)]="formTags"
+        name="tags"
+        placeholder="vpn, remote, network"
+      />
+
+      <div class="btn-row">
+        <button
+          type="submit"
+          class="btn btn-primary"
+          [disabled]="saving"
+        >
+          {{ saving ? 'Saving...' : 'Save Article' }}
+        </button>
+
+        <button
+          type="button"
+          class="btn btn-outline"
+          (click)="showForm = false"
+          [disabled]="saving"
+        >
+          Cancel
+        </button>
+      </div>
+    </form>
+  </div>
+}
+
+<div class="toolbar">
+  <input
+    type="text"
+    [(ngModel)]="search"
+    placeholder="Search articles..."
+    (keyup.enter)="load()"
+  />
+
+  <button type="button" class="btn btn-outline" (click)="load()">
+    Search
+  </button>
+</div>
+
+@if (loading) {
+  <div class="card muted">Loading articles...</div>
+} @else if (articles.length === 0) {
+  <div class="card muted">No articles found.</div>
+} @else {
+  <div class="kb-grid">
+    @for (article of articles; track article.id) {
+      <div class="card">
+        <div class="row-between">
+          <h3>#{{ article.id }} {{ article.title }}</h3>
+
+          <span
+            class="small"
+            [class]="article.hasEmbedding ? 'tag-ok' : 'muted'"
+          >
+            {{ article.hasEmbedding ? 'Indexed' : 'Keyword only' }}
+          </span>
+        </div>
+
+        <p class="pre-wrap">{{ article.content }}</p>
+
+        <div class="row-between mt-sm">
+          <div class="tags">
+            @for (tag of article.tags; track tag) {
+              <span class="tag">{{ tag }}</span>
+            }
+          </div>
+
+          <span class="muted small">
+            Updated {{ article.updatedAt | date: 'shortDate' }}
+          </span>
+        </div>
+
+        @if (auth.isAdmin()) {
+          <div class="btn-row mt-sm">
+            <button
+              type="button"
+              class="btn btn-sm btn-outline"
+              (click)="startEdit(article)"
+            >
+              Edit
+            </button>
+
+            <button
+              type="button"
+              class="btn btn-sm btn-danger"
+              (click)="delete(article)"
+            >
+              Delete
+            </button>
+          </div>
+        }
+      </div>
+    }
+  </div>
+}
