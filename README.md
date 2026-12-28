@@ -137,7 +137,9 @@ cd BE\_DotNet8
 
 &#x20;  - Swagger UI: `http://localhost:60901/swagger` \*(verify the port matches `Properties/launchSettings.json`)\*
 
-3\. \*\*Database Setup & Migrations:\*\* 
+
+
+4\. \*\*Database Setup & Migrations:\*\* 
 
 No manual SQL script is required when running in the `Development` environment.
 
