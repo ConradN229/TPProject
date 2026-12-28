@@ -21,7 +21,7 @@ A full-stack FAQ management application where users/agents submit questions, the
 
 \- \*\*Frontend:\*\* Angular (Standalone Components), Pure CSS
 
-\- \*\*AI Integration:\*\* Google Gemini REST API (`gemini-flash-latest` + `gemini-embedding-001`) with automatic \*\*Keyword + Mock fallback\*\* when no API key is configured
+\- \*\*AI Integration:\*\* Google Gemini REST API (`gemini-3.5-flash-lite` + `gemini-embedding-001`) with automatic \*\*Keyword + Mock fallback\*\* when no API key is configured
 
 
 
@@ -137,6 +137,21 @@ cd BE\_DotNet8
 
 &#x20;  - Swagger UI: `http://localhost:60901/swagger` \*(verify the port matches `Properties/launchSettings.json`)\*
 
+3\. \*\*Database Setup & Migrations:\*\* 
+
+No manual SQL script is required when running in the `Development` environment.
+
+- **Automatic (Default):** On startup, the API runs:
+  - `await db.Database.MigrateAsync();` — creates the `TpProjectDb` database (if it does not exist) and applies all EF Core migrations from `BE_DotNet8/Migrations/`.
+  - `await DbSeeder.SeedAsync(db, hasher);` — seeds the demo accounts (`admin@demo.com` / `user@demo.com`), 10 Knowledge Base articles, and 3 sample questions (idempotent: only seeds when tables are empty).
+- **Manual (Optional):** If you prefer applying migrations manually or are running outside `Development`:
+  ```bash
+  cd BE_DotNet8
+  dotnet tool install --global dotnet-ef # if not already installed
+  dotnet ef database update
+  ```
+- **SQL Server requirement:** Ensure your SQL Server instance is running and the `ConnectionStrings:DefaultConnection` value in `appsettings.json` matches your local instance (e.g. `Server=localhost;...` or `Server=localhost\\SQLEXPRESS;...` or `(localdb)\\MSSQLLocalDB`).
+
 
 
 \---
@@ -184,7 +199,6 @@ Open: `http://localhost:4200`
 
 
 \---
-
 
 
 \## Demo Accounts (Auto-seeded on startup)
