@@ -3,28 +3,68 @@
   "WorkspaceRootPath": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\controllers\\knowledgebasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:controllers\\knowledgebasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\ai\\semanticknowledgeretriever.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:ai\\semanticknowledgeretriever.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\ai\\keywordknowledgeretriever.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:ai\\keywordknowledgeretriever.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\ai\\models\\knowledgematch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:ai\\models\\knowledgematch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\ai\\models\\aisuggestionresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:ai\\models\\aisuggestionresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\ai\\mock\\mockaisuggestionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:ai\\mock\\mockaisuggestionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\ai\\mock\\mockembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:ai\\mock\\mockembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\ai\\interfaces\\iknowledgeretriever.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:ai\\interfaces\\iknowledgeretriever.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\ai\\interfaces\\iembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:ai\\interfaces\\iembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\ai\\interfaces\\iaisuggestionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:ai\\interfaces\\iaisuggestionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\ai\\geminiai\\geminiembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:ai\\geminiai\\geminiembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\ai\\geminiai\\geminisuggestionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:ai\\geminiai\\geminisuggestionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\services\\knowledgebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:services\\knowledgebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\controllers\\knowledgebasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:controllers\\knowledgebasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\services\\interfaces\\iknowledgebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -35,14 +75,6 @@
       "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:services\\questionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\ai\\keywordknowledgeretriever.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:ai\\keywordknowledgeretriever.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\ai\\semanticknowledgeretriever.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:ai\\semanticknowledgeretriever.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -51,24 +83,12 @@
       "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:dtos\\knowledgebase\\reindexresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\ai\\geminiai\\geminiembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:ai\\geminiai\\geminiembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\options\\aioptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:options\\aioptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|e:\\testproject\\tpprojectgithub\\be_dotnet8\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{89521AE3-7FA4-47F3-B613-DBA4669D744C}|BE_DotNet8.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -78,17 +98,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 8,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AQIAABwAAAAAAAAAAAAcwDkAAAABAAAA",
+              "ViewState": "AQIAABkAAAAAAAAAAAAcwGYAAAAZAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-26T10:32:26.23Z",
               "IsPinned": true,
@@ -96,7 +116,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "KnowledgeBaseController.cs",
               "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\Controllers\\KnowledgeBaseController.cs",
               "RelativeDocumentMoniker": "Controllers\\KnowledgeBaseController.cs",
@@ -110,7 +130,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 17,
               "Title": "QuestionService.cs",
               "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\Services\\QuestionService.cs",
               "RelativeDocumentMoniker": "Services\\QuestionService.cs",
@@ -124,7 +144,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 2,
               "Title": "AuthController.cs",
               "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
@@ -133,11 +153,12 @@
               "ViewState": "AQIAAAYAAAAAAAAAAAAAACgAAABYAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-27T17:11:52.944Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "QuestionsController.cs",
               "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\Controllers\\QuestionsController.cs",
               "RelativeDocumentMoniker": "Controllers\\QuestionsController.cs",
@@ -151,20 +172,85 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MockEmbeddingService.cs",
-              "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\Mock\\MockEmbeddingService.cs",
-              "RelativeDocumentMoniker": "AI\\Mock\\MockEmbeddingService.cs",
-              "ToolTip": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\Mock\\MockEmbeddingService.cs",
-              "RelativeToolTip": "AI\\Mock\\MockEmbeddingService.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAlAAAA",
+              "DocumentIndex": 5,
+              "Title": "KnowledgeMatch.cs",
+              "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\Models\\KnowledgeMatch.cs",
+              "RelativeDocumentMoniker": "AI\\Models\\KnowledgeMatch.cs",
+              "ToolTip": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\Models\\KnowledgeMatch.cs",
+              "RelativeToolTip": "AI\\Models\\KnowledgeMatch.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-28T04:02:11.226Z",
+              "WhenOpened": "2026-12-28T05:12:03.801Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 6,
+              "Title": "AiSuggestionResult.cs",
+              "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\Models\\AiSuggestionResult.cs",
+              "RelativeDocumentMoniker": "AI\\Models\\AiSuggestionResult.cs",
+              "ToolTip": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\Models\\AiSuggestionResult.cs",
+              "RelativeToolTip": "AI\\Models\\AiSuggestionResult.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:11:56.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MockAiSuggestionService.cs",
+              "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\Mock\\MockAiSuggestionService.cs",
+              "RelativeDocumentMoniker": "AI\\Mock\\MockAiSuggestionService.cs",
+              "ToolTip": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\Mock\\MockAiSuggestionService.cs",
+              "RelativeToolTip": "AI\\Mock\\MockAiSuggestionService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:11:19.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IKnowledgeRetriever.cs",
+              "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\Interfaces\\IKnowledgeRetriever.cs",
+              "RelativeDocumentMoniker": "AI\\Interfaces\\IKnowledgeRetriever.cs",
+              "ToolTip": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\Interfaces\\IKnowledgeRetriever.cs",
+              "RelativeToolTip": "AI\\Interfaces\\IKnowledgeRetriever.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:11:17.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IEmbeddingService.cs",
+              "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\Interfaces\\IEmbeddingService.cs",
+              "RelativeDocumentMoniker": "AI\\Interfaces\\IEmbeddingService.cs",
+              "ToolTip": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\Interfaces\\IEmbeddingService.cs",
+              "RelativeToolTip": "AI\\Interfaces\\IEmbeddingService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:11:14.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IAiSuggestionService.cs",
+              "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\Interfaces\\IAiSuggestionService.cs",
+              "RelativeDocumentMoniker": "AI\\Interfaces\\IAiSuggestionService.cs",
+              "ToolTip": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\Interfaces\\IAiSuggestionService.cs",
+              "RelativeToolTip": "AI\\Interfaces\\IAiSuggestionService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:11:13.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "KeywordKnowledgeRetriever.cs",
               "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\KeywordKnowledgeRetriever.cs",
               "RelativeDocumentMoniker": "AI\\KeywordKnowledgeRetriever.cs",
@@ -177,20 +263,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 13,
               "Title": "GeminiSuggestionService.cs",
               "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\GeminiAi\\GeminiSuggestionService.cs",
               "RelativeDocumentMoniker": "AI\\GeminiAi\\GeminiSuggestionService.cs",
               "ToolTip": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\GeminiAi\\GeminiSuggestionService.cs",
               "RelativeToolTip": "AI\\GeminiAi\\GeminiSuggestionService.cs",
-              "ViewState": "AQIAAHoAAAAAAAAAAAAowJgAAAAdAAAA",
+              "ViewState": "AQIAABIAAAAAAAAAAAAewDAAAAAIAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-28T03:07:29.553Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 18,
               "Title": "DbSeeder.cs",
               "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\Data\\DbSeeder.cs",
               "RelativeDocumentMoniker": "Data\\DbSeeder.cs",
@@ -203,7 +289,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 15,
               "Title": "KnowledgeBaseService.cs",
               "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\Services\\KnowledgeBaseService.cs",
               "RelativeDocumentMoniker": "Services\\KnowledgeBaseService.cs",
@@ -216,7 +302,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 19,
               "Title": "ReindexResultDto.cs",
               "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\DTOs\\KnowledgeBase\\ReindexResultDto.cs",
               "RelativeDocumentMoniker": "DTOs\\KnowledgeBase\\ReindexResultDto.cs",
@@ -228,7 +314,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 12,
               "Title": "GeminiEmbeddingService.cs",
               "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\GeminiAi\\GeminiEmbeddingService.cs",
               "RelativeDocumentMoniker": "AI\\GeminiAi\\GeminiEmbeddingService.cs",
@@ -236,11 +322,12 @@
               "RelativeToolTip": "AI\\GeminiAi\\GeminiEmbeddingService.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-27T19:59:55.739Z"
+              "WhenOpened": "2026-12-27T19:59:55.739Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 16,
               "Title": "IKnowledgeBaseService.cs",
               "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\Services\\Interfaces\\IKnowledgeBaseService.cs",
               "RelativeDocumentMoniker": "Services\\Interfaces\\IKnowledgeBaseService.cs",
@@ -253,7 +340,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 3,
               "Title": "SemanticKnowledgeRetriever.cs",
               "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\AI\\SemanticKnowledgeRetriever.cs",
               "RelativeDocumentMoniker": "AI\\SemanticKnowledgeRetriever.cs",
@@ -266,7 +353,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 20,
               "Title": "launchSettings.json",
               "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Properties\\launchSettings.json",
@@ -278,7 +365,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 21,
               "Title": "AiOptions.cs",
               "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\Options\\AiOptions.cs",
               "RelativeDocumentMoniker": "Options\\AiOptions.cs",
@@ -290,15 +377,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 14,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\appsettings.Development.json",
               "RelativeDocumentMoniker": "appsettings.Development.json",
               "ToolTip": "E:\\TestProject\\TPProjectGitHub\\BE_DotNet8\\appsettings.Development.json",
               "RelativeToolTip": "appsettings.Development.json",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAABEAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAABGAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-27T18:37:17.041Z"
+              "WhenOpened": "2026-12-27T18:37:17.041Z",
+              "EditorCaption": ""
             }
           ]
         }
